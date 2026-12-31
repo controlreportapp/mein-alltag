@@ -6,3 +6,20 @@
 @media(max-width:560px){.employer-toolbar{align-items:stretch}.employer-toolbar .secondary-btn{padding:10px;font-size:12px}.expense-add{grid-template-columns:1fr 82px 38px}.annual-row{gap:6px}.annual-row span:last-child{min-width:80px}}
 
 .employer-notes{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px 16px;margin:0 0 18px}.employer-notes label{display:block;font-size:13px;font-weight:700;color:var(--green);margin-bottom:8px}.employer-notes textarea{display:block;width:100%;min-height:94px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:12px;background:#fafbf9;color:var(--ink);font:14px/1.5 inherit;outline:none}.employer-notes textarea:focus{border-color:#7b9b8d;box-shadow:0 0 0 3px #e8f1ec}.employer-notes span{display:block;margin-top:7px;color:var(--muted);font-size:11px;line-height:1.4}
+
+/* Einfacher Zugangsschutz: nur als Huerde gedacht, nicht als echte Geheimhaltung. */
+body:not(.unlocked)>header,body:not(.unlocked)>main,body:not(.unlocked)>footer{display:none!important}
+.login-gate{display:none;min-height:100vh;padding:24px;align-items:center;justify-content:center;background:var(--cream)}
+body:not(.unlocked) .login-gate{display:flex}
+.login-card{width:min(100%,390px);background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.login-mark{margin-bottom:20px}.login-card h1{font-size:32px;margin-bottom:8px}.login-card label{display:block;font-size:12px;color:var(--muted);font-weight:700;margin:14px 0}.login-card input{display:block;width:100%;margin-top:6px;padding:13px;border:1px solid var(--line);border-radius:10px;background:#fafbf9;color:var(--ink)}.login-error{color:#a34f48;font-size:13px;min-height:18px;margin:8px 0}
+
+/* Schnellauswahl für häufig benötigte Einkaufsprodukte */
+.quick-products{margin:22px 0 18px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.quick-products-heading h2{font:700 18px Manrope,Arial,sans-serif;margin:0 0 5px}
+.quick-products-heading p{font-size:13px;color:var(--muted);margin:0 0 14px}
+.quick-product-group{padding:12px 0;border-top:1px solid var(--line)}
+.quick-product-group h3{font-size:14px;margin:0 0 10px;color:var(--green)}
+.quick-product-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.quick-product-btn{border:1px solid #dce6df;background:#f5f8f5;color:var(--ink);border-radius:999px;padding:8px 12px;font-size:13px;min-height:36px}
+.quick-product-btn:active{background:var(--mint);border-color:var(--green)}
